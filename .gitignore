@@ -1,0 +1,92 @@
+# This .gitignore applies to every Flutter project nested under this folder
+# (manager/, taxi/, and any future ones) via recursive glob patterns.
+
+# Flutter/Dart/Pub related
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/build/
+**/doc/api/
+
+# Android related
+**/android/**/gradle-wrapper.jar
+**/android/.gradle/
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/key.properties
+**/*.keystore
+**/*.jks
+
+# iOS/Xcode related
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*sync/
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vagrant/
+**/ios/**/DerivedData/
+**/ios/**/Icon?
+**/ios/**/Pods/
+**/ios/**/.symlinks/
+**/ios/**/profile
+**/ios/**/xcuserdata/
+**/ios/**/.generated/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/.last_build_id
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+!**/ios/**/default.mode1v3
+!**/ios/**/default.mode2v3
+!**/ios/**/default.pbxuser
+!**/ios/**/default.perspectivev3
+
+# Web related
+**/lib/generated_plugin_registrant.dart
+
+# Symbolication/obfuscation related
+**/app.*.symbols
+**/app.*.map.json
+
+# Secrets / credentials — never commit these
+**/.env
+**/.env.*
+**/*secret*
+**/*.pem
+**/*.p12
+**/*apikey*
+**/*api_key*
+**/google-services.json
+**/GoogleService-Info.plist
+**/firebase_options.dart
+**/*.keystore.properties
+
+# IDE related
+**/*.iml
+**/*.ipr
+**/*.iws
+**/.idea/
+#**/.vscode/
+
+# OS/misc
+**/.DS_Store
+**/*.class
+**/*.log
+**/*.swp
+**/.buildlog/
+**/.history/
